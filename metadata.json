@@ -1,0 +1,6 @@
+{
+  "name": "Biscayne Drive",
+  "description": "Endless 3D Miami coastal driving game with procedural tracks, realistic physics, dynamic weather, planar reflections, traffic AI, upgrades, and a car showroom.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
